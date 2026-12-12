@@ -1,7 +1,7 @@
 {
-  "catalogExportDate": "2026-11-19T02:18:58Z",
-  "totalRecords": 24006,
-  "totalUnfilteredRecords": 25267,
+  "catalogExportDate": "2026-12-12T03:18:24Z",
+  "totalRecords": 24408,
+  "totalUnfilteredRecords": 25418,
   "catalogs": {
     "filtered": {
       "json": "https://hossain-khan.github.io/android-device-catalog-parser/catalog-data/android-devices-catalog.json",

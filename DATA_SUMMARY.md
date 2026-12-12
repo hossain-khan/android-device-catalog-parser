@@ -1,20 +1,20 @@
-The data summarizes information from a catalog of devices, specifically **24006 devices** were parsed from a CSV file.
+The data summarizes information from a catalog of devices, specifically **24408 devices** were parsed from a CSV file.
 
 The devices are categorized into several form factors:
-*   **Phones**: 13,930 devices
-*   **Tablets**: 7,010 devices
-*   **TVs**: 2,847 devices
+*   **Phones**: 14,009 devices
+*   **Tablets**: 7,319 devices
+*   **TVs**: 2,861 devices
 *   **Wearables**: 135 devices
 *   **Desktops**: 54 devices
 *   **Android Automotive**: 29 devices
 *   **Google Play Games on PC**: 1 device
 
 The catalog includes a wide variety of components and specifications:
-*   **Unique Processors**: 715
+*   **Unique Processors**: 716
 
-*   **Unique GPUs**: 366
+*   **Unique GPUs**: 367
 
-*   **Unique Screen Sizes**: The catalog contains 336 unique screen resolutions, ranging from small (e.g., 240x282) to very large (e.g., 2560x3840).
+*   **Unique Screen Sizes**: The catalog contains 337 unique screen resolutions, ranging from small (e.g., 240x282) to very large (e.g., 2560x3840).
 
 *   **Unique ABIs (Application Binary Interfaces)**: The supported ABIs are "arm64-v8a", "armeabi", "armeabi-v7a", "x86", "x86_64".
 
@@ -28,12 +28,12 @@ In essence, the data provides a detailed snapshot of the hardware and software d
 
 
 ```
-Parsed 24006 devices from the catalog CSV file.
+Parsed 24408 devices from the catalog CSV file.
 
 **Form factor counts:**
-"Phone": 13930
-"Tablet": 7010
-"TV": 2847
+"Phone": 14009
+"Tablet": 7319
+"TV": 2861
 "Wearable": 135
 "Desktop": 54
 "Android Automotive": 29
@@ -45,6 +45,7 @@ Parsed 24006 devices from the catalog CSV file.
 "AMD Ryzen 3 3250C"
 "AMD Ryzen 3 5425C"
 "AMD Ryzen 3 7320C"
+"AMD Ryzen 5 7520C"
 "Allwinner A100"
 "Allwinner A133"
 "Allwinner A133Pro"
@@ -90,6 +91,7 @@ Parsed 24006 devices from the catalog CSV file.
 "Amlogic AMLT982"
 "Asr ASR8661"
 "Asr ASR8662"
+"Asr ASR8861"
 "Broadcom BCM72113"
 "Google Tensor"
 "Google Tensor G2"
@@ -232,7 +234,6 @@ Parsed 24006 devices from the catalog CSV file.
 "Mediatek MT6765V/XBA"
 "Mediatek MT6765X"
 "Mediatek MT6768"
-"Mediatek MT6768V/CB"
 "Mediatek MT6769"
 "Mediatek MT6769H"
 "Mediatek MT6769T"
@@ -345,6 +346,7 @@ Parsed 24006 devices from the catalog CSV file.
 "Mediatek MT8196"
 "Mediatek MT8312"
 "Mediatek MT8317"
+"Mediatek MT8321"
 "Mediatek MT8365"
 "Mediatek MT8370AV/A"
 "Mediatek MT8371"
@@ -625,7 +627,6 @@ Parsed 24006 devices from the catalog CSV file.
 "Rockchip RK3190"
 "Rockchip RK3288"
 "Rockchip RK3326"
-"Rockchip RK3328"
 "Rockchip RK3368"
 "Rockchip RK3368H"
 "Rockchip RK3368a"
@@ -633,6 +634,7 @@ Parsed 24006 devices from the catalog CSV file.
 "Rockchip RK3562"
 "Rockchip RK3566"
 "Rockchip RK3568"
+"Rockchip RK3572"
 "Rockchip RK3576"
 "Rockchip RK3583"
 "Rockchip RK3588"
@@ -694,7 +696,6 @@ Parsed 24006 devices from the catalog CSV file.
 "Samsung s5e9965"
 "SmarterSilicon SS1101"
 "Socionext SC1408AJ1"
-"Spreadtrum SC6815A"
 "Spreadtrum SC6820"
 "Spreadtrum SC7715A"
 "Spreadtrum SC7715T"
@@ -773,7 +774,6 @@ Parsed 24006 devices from the catalog CSV file.
 "16x ARM Mali G2-Ultra (1600 MHz)"
 "2x AMD Radeon 610M (1900 MHz)"
 "2x ARM Mali 400 (600 MHz)"
-"2x ARM Mali 450 (500 MHz)"
 "2x ARM Mali 470 (600 MHz)"
 "2x ARM Mali G31 (600 MHz)"
 "2x ARM Mali G31 (650 MHz)"
@@ -893,6 +893,8 @@ Parsed 24006 devices from the catalog CSV file.
 "ARM Mali G31 (500 MHz)"
 "ARM Mali G31 (550 MHz)"
 "ARM Mali G31 (700 MHz)"
+"ARM Mali G310 (1050 MHz)"
+"ARM Mali G310 (1248 MHz)"
 "ARM Mali G310 (620 MHz)"
 "ARM Mali G310 (819 MHz)"
 "ARM Mali G52 (1001 MHz)"
@@ -1148,14 +1150,13 @@ Parsed 24006 devices from the catalog CSV file.
 "360x640"
 "368x448"
 "384x384"
+"384x854"
 "390x390"
 "396x396"
-"396x880"
 "400x400"
 "402x402"
 "402x476"
 "408x408"
-"412x502"
 "416x416"
 "426x426"
 "432x432"
@@ -1179,6 +1180,7 @@ Parsed 24006 devices from the catalog CSV file.
 "480x1010"
 "480x1014"
 "480x1016"
+"480x1120"
 "480x1170"
 "480x1280"
 "498x498"
@@ -1186,8 +1188,8 @@ Parsed 24006 devices from the catalog CSV file.
 "540x1080"
 "540x1092"
 "540x1132"
-"540x1140"
 "540x1168"
+"540x1170"
 "540x1172"
 "540x1200"
 "540x1208"
@@ -1243,7 +1245,6 @@ Parsed 24006 devices from the catalog CSV file.
 "768x1366"
 "768x1368"
 "800x1216"
-"800x1232"
 "800x1280"
 "800x1332"
 "800x1333"
@@ -1323,6 +1324,7 @@ Parsed 24006 devices from the catalog CSV file.
 "1156x2510"
 "1188x2790"
 "1200x1600"
+"1200x1800"
 "1200x1920"
 "1200x2000"
 "1200x2600"
@@ -1402,6 +1404,7 @@ Parsed 24006 devices from the catalog CSV file.
 "1584x2160"
 "1600x2176"
 "1600x2240"
+"1600x2300"
 "1600x2400"
 "1600x2456"
 "1600x2464"
@@ -1519,11 +1522,13 @@ Parsed 24006 devices from the catalog CSV file.
 "170"
 "175"
 "177"
+"178"
 "180"
 "182"
 "186"
 "188"
 "190"
+"192"
 "194"
 "195"
 "196"
@@ -1532,6 +1537,7 @@ Parsed 24006 devices from the catalog CSV file.
 "202"
 "204"
 "205"
+"208"
 "210"
 "212"
 "213"
